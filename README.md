@@ -1,4 +1,4 @@
-# ReturnsAI - AI-Powered D2C Returns & Exchanges Platform
+# ezReturns - AI-Powered D2C Returns & Exchanges Platform
 
 A premium, modern frontend for an AI-powered Returns & Exchanges platform built with **Next.js**, **React**, **Tailwind CSS**, and **Framer Motion**.
 
